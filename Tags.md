@@ -1,0 +1,1 @@
+node.js,webpack,react,es6,es2015,babel-core,babel-loader,babel-preset-es2015,babel-preset-react,css-loader,extract-text-webpack-plugin,html-webpack-plugin,node-sass,react,react-dom,sass-loader,style-loader,webpack-dev-server,typescript
