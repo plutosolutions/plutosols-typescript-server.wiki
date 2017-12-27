@@ -8,4 +8,4 @@
 [Twitter](https://goo.gl/h8iyRJ) | 
 [Website](https://goo.gl/qqwh6k) | 
 
-**Pluto TypeScript Development Server** is a readiness development server and environment for TypeScript development. It uses webpack, babel and necessary dependencies to initial readiness environment for TypeScript development. We can enhance it to support otherwise development such as Angular 2+, React, Redux, etc.
+We are preparing a readiness environment for for TypeScript development ready for upcoming projects of React development. We use webpack, babel, and necessary dependencies to initial readiness environment and we are able to enhance it to support otherwise development such as Angular 2+, React, Redux, etc.
