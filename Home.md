@@ -8,4 +8,4 @@
 [Twitter](https://goo.gl/h8iyRJ) | 
 [Website](https://goo.gl/qqwh6k) | 
 
-We are preparing a readiness environment for for TypeScript development ready for upcoming projects of React development. We use webpack, babel, and necessary dependencies to initial readiness environment and we are able to enhance it to support otherwise development such as Angular 2+, React, Redux, etc.
+We prepare a readiness environment for for TypeScript development ready for upcoming projects of React development. We use webpack, babel, and necessary dependencies to initial readiness environment and we are able to enhance it to support otherwise development such as Angular 2+, React, Redux, etc.
